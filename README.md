@@ -9,7 +9,7 @@ kind: "package-reference"
 
 <h1 align="center">ChatGPT Link</h1>
 
-<p align="center">包名 <code>dsh-gpt-link</code> · 版本 <code>0.2.0</code> · DeepSeek Harness 插件</p>
+<p align="center">包名 <code>dsh-gpt-link</code> · 版本 <code>0.2.1</code> · DeepSeek Harness 插件</p>
 
 ## 概述
 
@@ -34,7 +34,7 @@ kind: "package-reference"
 
 ## 安装
 
-需要 macOS 上的 DSH Desktop，内置 `@deepseek-ai/dsh` 版本为 `>=0.2.1-rc.2 <0.3.0`。
+需要带内置 `@deepseek-ai/dsh` 的 DSH Desktop，版本为 `>=0.2.1-rc.2 <0.5.0-0`（0.2.1-rc.2 至 0.4.x；0.4.0-rc.2 已验证）。
 
 ### 从插件市场安装
 

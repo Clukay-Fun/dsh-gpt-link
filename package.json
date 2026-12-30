@@ -1,6 +1,6 @@
 {
   "name": "dsh-gpt-link",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "DeepSeek Harness plugin: sign in with ChatGPT to use GPT models through DSH's bundled pi-ai Codex route, and see that account's quota.",
   "author": "Clukay-Fun",
   "license": "MIT",
@@ -15,7 +15,7 @@
   "type": "module",
   "engines": {
     "node": "^22.19.0 || >=24",
-    "dsh": ">=0.2.1-rc.2 <0.3.0"
+    "dsh": ">=0.2.1-rc.2 <0.5.0-0"
   },
   "exports": {
     ".": "./index.js",
@@ -35,6 +35,9 @@
     "LICENSE"
   ],
   "dsh": {
+    "engines": {
+      "dsh": ">=0.2.1-rc.2 <0.5.0-0"
+    },
     "bundle": {
       "patch": "./cordis.patch.yml"
     },
